@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Provas Irrefutáveis do Meu Amor ❤️</title>
+<style>
+  body{font-family:Arial, sans-serif;background:#fff6fb;margin:0;padding:30px;color:#333}
+  .container{max-width:800px;margin:0 auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+  h1{text-align:center;color:#ff4d8a}
+  .counter{font-size:22px;text-align:center;margin:20px 0;color:#ff4d8a;font-weight:bold}
+  ul{line-height:1.6}
+  .certificate{border:2px dashed #ff4d8a;padding:20px;margin-top:20px;text-align:center;border-radius:8px}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>💖 Provas Irrefutáveis do Meu Amor 💖</h1>
+  <p><b>Diana</b> declara solenemente que ama mais <b>Diogo</b> — e aqui estão as provas!</p>
+
+  <div class="counter" id="daysTogether"></div>
+
+  <h2>📜 Provas</h2>
+  <ul id="proofs">
+    <li>Guardo o último pedaço de pizza só para ti 🍕</li>
+    <li>Rio das tuas piadas, mesmo quando não têm graça 😂</li>
+    <li>Penso em ti antes de adormecer todas as noites 🌙</li>
+    <li>Faço planos futuros sempre contigo 💍</li>
+  </ul>
+
+  <div class="certificate">
+    <h2>Certificado de Amor Incontestável</h2>
+    <p>Assinado: <b>Diana</b> 💌<br>
+    Destinatário: <b>Diogo</b> 💘</p>
+  </div>
+</div>
+
+<script>
+function calcDays(){
+  const startDate = new Date("2022-07-02");
+  const today = new Date();
+  const diff = today - startDate;
+  const days = Math.floor(diff / (1000*60*60*24));
+  document.getElementById("daysTogether").innerText = "Estamos juntos há " + days + " dias 💕";
+}
+calcDays();
+</script>
+
+</body>
+</html>
